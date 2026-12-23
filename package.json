@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "covers": "node scripts/make-covers.mjs",
+    "assets": "node scripts/make-assets.mjs",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "test:content": "node scripts/test-content.mjs",
@@ -16,8 +16,7 @@
     "gsap": "^3.15.1",
     "motion": "^15.0.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "three": "^0.188.0"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.4.0",

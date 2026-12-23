@@ -16,10 +16,12 @@
 
 `status` is `planned`, `in-progress`, `published` or `hidden`.
 
-## Settings
-- Contact links, design portfolio link and CV: `src/data/site.js`. Put an analyst résumé in `public/` and set `cv`.
+## Pages and settings
+- Five pages: home, work, experience, profile, contact (`src/pages/`), prerendered to static HTML.
+- Contact and platform links: `src/data/site.js`. Toolkit, certificates and publications are there too.
+- CV and favicons are generated: edit `scripts/make-assets.mjs`, then `npm run assets`.
+- Artwork in `public/img/art/` was cut from the design mockups. The device screens are illustrative.
 - Canonical links, social image and sitemap: build with `SITE_URL=https://your-url npm run build`.
-- Certificates show IDs only; add document links after you approve public copies.
 
 ## Deploy (GitHub Pages)
 Source lives on `main`; the built site is served from the `gh-pages` branch.

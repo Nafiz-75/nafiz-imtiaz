@@ -1,10 +1,12 @@
 ---
-title: "Hotel Booking Cancellations"
+title: "Hotel cancellations"
 order: 2
 status: planned
-question: "How do cancellation rates vary by booking channel and lead time?"
+question: "How does lead time affect cancellations?"
+label: "Tableau"
+theme: teal
 tools: ["SQL", "Python", "Tableau"]
-cover: "/projects/hotel-cancellations/preview.svg"
+cover: "/projects/hotel-cancellations/preview.webp"
 coverKind: illustration
 coverAlt: "Concept illustration: a booking calendar with grouped lead-time bands"
 finding: null

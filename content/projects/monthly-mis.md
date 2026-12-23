@@ -1,10 +1,12 @@
 ---
-title: "Monthly MIS Reporting Automation"
+title: "Monthly MIS reporting"
 order: 3
 status: planned
-question: "Can a new month of sales reports be checked and combined in one refresh?"
+question: "Which records need review before month-end?"
+label: ""
+theme: violet
 tools: ["Excel", "Power Query", "SQL"]
-cover: "/projects/monthly-mis/preview.svg"
+cover: "/projects/monthly-mis/preview.webp"
 coverKind: illustration
 coverAlt: "Concept illustration: a spreadsheet grid with highlighted exceptions"
 finding: null

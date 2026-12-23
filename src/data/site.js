@@ -1,53 +1,48 @@
-// Every public word and link. Contact details come from the owner's résumé.
+// Every public word and link.
 export const site = {
   name: 'Nafiz Imtiaz',
   email: 'nafiz5627@gmail.com',
   linkedin: 'https://www.linkedin.com/in/nafiz-imtiaz-70715b33b/',
   github: 'https://github.com/Nafiz-75',
+  maven: 'https://app.mavenanalytics.io/portfolio',
+  tableau: 'https://public.tableau.com/app/profile/md.nafiz.imtiaz/vizzes',
   designPortfolio: 'https://nafiz-75.github.io/Nafiz-Imtiaz-Portfolio/',
-  // Put an analyst résumé PDF in public/ and set its file name to show "Download CV".
-  cv: null,
+  cv: 'Nafiz_Imtiaz_Analyst_CV.pdf',
 }
 
-export const hero = {
-  headline: ['Data Analytics &', 'Business Intelligence'],
-  intro:
-    'I’m Nafiz Imtiaz, a CSE graduate and UI/UX designer in travel technology. I’ve learned Power BI and Tableau. I’m building analytics projects around the decisions teams make every day, from investigating missed sales targets to understanding hotel cancellations.',
-  views: [
-    { id: 'sales', label: 'Sales', note: 'Aligned bars with a target marker' },
-    { id: 'cancellations', label: 'Cancellations', note: 'Calendar grouped by lead time' },
-    { id: 'reporting', label: 'Reporting', note: 'A grid with highlighted exceptions' },
-    { id: 'inventory', label: 'Inventory', note: 'Stock levels with a reorder line' },
+export const pages = {
+  home: { title: 'Nafiz Imtiaz | Data Analytics & Business Intelligence', description: 'Nafiz Imtiaz is a CSE graduate in Bangladesh who uses Power BI and Tableau to explore sales trends and customer behavior.' },
+  work: { title: 'Analytics projects | Nafiz Imtiaz', description: 'Four business questions Nafiz Imtiaz is exploring with data: sales targets, hotel cancellations, MIS reporting and inventory.' },
+  experience: { title: 'Experience at ObakNil Travel Tech | Nafiz Imtiaz', description: 'UI/UX design of hotel booking journeys and operational dashboards at ObakNil Travel Tech.' },
+  profile: { title: 'Profile, toolkit and training | Nafiz Imtiaz', description: 'Toolkit, education, Ostad data analytics training, certificates and publications of Nafiz Imtiaz.' },
+  contact: { title: 'Contact | Nafiz Imtiaz', description: 'Email Nafiz Imtiaz about an analyst role or a project.' },
+}
+
+export const toolkit = {
+  main: [
+    { name: 'Power BI', text: 'Reporting and dashboards', art: 'i-powerbi' },
+    { name: 'Tableau', text: 'Visual analysis', art: 'i-tableau' },
+  ],
+  more: [
+    { name: 'SQL', text: 'Queries, data extraction and reporting', icon: 'sql' },
+    { name: 'Excel', text: 'Pivot tables, lookups and data cleaning', icon: 'excel' },
+    { name: 'Python', text: 'Pandas and NumPy', icon: 'python' },
+    { name: 'Figma', text: 'User flows and prototypes', icon: 'figma' },
   ],
 }
 
-export const about =
-  'I graduated from Daffodil International University with a B.Sc. in Computer Science and Engineering. At ObakNil, I’ve worked on hotel booking experiences and administrative dashboards. Designing those screens made me curious about the decisions behind them. Which numbers help a manager spot a problem? What can booking data tell us about cancellations?'
+export const certificates = [
+  { label: 'Completion certificate', href: 'certificates/completion-C32519.pdf' },
+  { label: 'Assessment certificate', href: 'certificates/assessment-A32518.pdf' },
+]
 
-export const experience = {
-  role: 'UI/UX Designer',
-  org: 'ObakNil',
-  dates: 'April 2026 – Present',
-  text: 'At ObakNil, I designed hotel booking journeys and administrative dashboards. I worked with developers to translate business requirements into user flows and interactive prototypes. That experience led me to ask how booking data could help teams understand cancellations.',
-  path: [
-    { title: 'Design the journey', text: 'Hotel booking flows from search to checkout.' },
-    { title: 'Design the dashboards', text: 'Administrative screens that operations teams work from.' },
-    { title: 'Ask the data question', text: 'How could booking data help teams understand cancellations?' },
-  ],
-}
+export const publications = [
+  { title: 'Burmese Grape Leaf Disease Dataset for Computer Vision-Based Plant Diagnosis', venue: 'Data in Brief' },
+  { title: 'Diagnosing Jujube Leaf Diseases via Image Classification', venue: 'Varendra University Conference' },
+]
 
-export const training = {
-  issuer: 'Ostad',
-  title: 'Data Analytics Job Ready Program',
-  batch: 'Batch 6',
-  certificates: [
-    { name: 'Certificate of Completion', id: 'C32519' },
-    { name: 'Certificate of Assessment', id: 'A32518' },
-  ],
-}
-
-// Tools listed here move to their project link once a published case study uses them.
-export const learned = [
-  { name: 'Power BI', icon: 'bars', tint: '#E0A100' },
-  { name: 'Tableau', icon: 'cross', tint: '#164BC5' },
+export const credentials = [
+  { title: 'AI+ Prompt Engineer Level 1', by: 'AI Certs' },
+  { title: 'Ask Questions & Analyze Content with Microsoft 365 Copilot', by: 'Microsoft Learn' },
+  { title: 'Agent X', by: 'NetCom Learning' },
 ]

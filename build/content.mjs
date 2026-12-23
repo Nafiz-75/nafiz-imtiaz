@@ -36,7 +36,7 @@ export function loadProjects(root, { strict = false } = {}) {
     projects.push({
       slug, status, order: d.order ?? 999, title: d.title ?? slug, question: d.question ?? '',
       tools: Array.isArray(d.tools) ? d.tools.map(String) : [], cover: d.cover ?? '',
-      coverKind: d.coverKind ?? 'illustration', coverAlt: d.coverAlt ?? '', featured: live && !!d.featured,
+      coverKind: d.coverKind ?? 'illustration', coverAlt: d.coverAlt ?? '', label: d.label ?? '', theme: d.theme ?? 'blue', featured: live && !!d.featured,
       ...(live && {
         finding: d.finding, repository: d.repository || null, dashboard: d.dashboard || null,
         dashboardLabel: d.dashboardLabel || 'View public dashboard', reportPdf: d.reportPdf || null,

@@ -27,7 +27,7 @@ ${head}
 <h1>${esc(p.title)}</h1>
 <p class="case__q">${esc(p.question)}</p>
 <p class="case__finding"><strong>Finding.</strong> ${esc(p.finding)}</p>
-<img class="case__cover" src="${up}${esc(p.cover.slice(1))}" alt="${esc(p.coverAlt)}" width="1600" height="1000">
+<img class="case__cover" src="${up}${esc(p.cover.slice(1))}" alt="${esc(p.coverAlt)}" >
 <article class="prose">${p.html}</article>
 <h2>Resources</h2>
 <div class="row">${res}</div>
